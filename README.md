@@ -16,7 +16,7 @@ A RESTful API built using **Node.js**, **Express.js**, and **MySQL** for managin
 # 🌐 Live Deployment
 
 * **Live API:** https://school-management-api-15fm.onrender.com
-* **GitHub Repository:** https://github.com/helloag-/School_ManagementAPI
+* **GitHub Repository:** https://github.com/helloag-p/School_ManagementAPI
 
 ---
 
